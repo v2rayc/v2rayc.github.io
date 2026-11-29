@@ -243,6 +243,16 @@ IPLC、IEPL中转，点对点专线连接。高速冲浪，科学上网不二选
     </div>
 <h4>FAQ</h4>
 <div class="panel panel-default">
+    <div class="panel-heading"><h5>WinXray 节点延迟检测如何优化视频访问？</h5></div>
+    <div class="panel-body">
+        WinXray 定期测速节点延迟和丢包率，并结合策略组自动选择最佳节点。保证视频流量通过低延迟节点，减少缓冲和卡顿，提高播放流畅度和网络体验。<hr />    </div>
+</div>
+<div class="panel panel-default">
+    <div class="panel-heading"><h5>Potatso Lite 是否支持多节点测试？</h5></div>
+    <div class="panel-body">
+        Potatso Lite 支持手动测试单个节点延迟，但不支持批量自动测速。用户需逐个连接测试节点性能，或者结合其他客户端获取更全面的测速信息。<hr />    </div>
+</div>
+<div class="panel panel-default">
     <div class="panel-heading"><h5>VLess 协议与 Vmess 有何不同？</h5></div>
     <div class="panel-body">
         VLess 是由 V2Ray 开发者推出的新一代无加密传输协议，相比 Vmess 更轻量、效率更高。VLess 去除了内置加密逻辑，支持外部加密层如 TLS，使其更适合现代代理环境，尤其在高延迟网络中表现更稳定。<hr />    </div>
@@ -253,9 +263,14 @@ IPLC、IEPL中转，点对点专线连接。高速冲浪，科学上网不二选
         支持。用户可以手动添加节点信息，或者通过扫描节点二维码导入节点。虽然不支持自动订阅更新，但足够满足轻量用户对节点管理和分流的需求。<hr />    </div>
 </div>
 <div class="panel panel-default">
-    <div class="panel-heading"><h5>Clash 订阅被墙或无法下载如何绕过？</h5></div>
+    <div class="panel-heading"><h5>Potatso Lite 是否支持手动节点管理？</h5></div>
     <div class="panel-body">
-        若订阅源被直接屏蔽，可尝试先在境外服务器上用代理代理获取订阅并通过中转服务器公开一个新的链接；或者使用 HTTPS 与 CDN 中转、或将订阅以文件形式托管在不易被封的云存储上。<hr />    </div>
+        支持。用户可手动输入节点信息或扫描二维码导入节点，并可进行修改或删除。虽然不支持自动订阅更新，但足以满足轻量用户对节点管理和流量分流的需求。<hr />    </div>
+</div>
+<div class="panel panel-default">
+    <div class="panel-heading"><h5>SSR 的协议参数如何提高抗封锁能力？</h5></div>
+    <div class="panel-body">
+        SSR 的协议参数可以模拟不同流量特征，使加密流量更像普通 HTTP 或 HTTPS。合理选择协议类型和混淆参数，可以有效降低被封锁的风险，提高节点长期可用性。<hr />    </div>
 </div>
 <div class="panel panel-default">
     <div class="panel-heading"><h5>Mellow 能与 Clash 共存吗？</h5></div>
@@ -273,24 +288,9 @@ IPLC、IEPL中转，点对点专线连接。高速冲浪，科学上网不二选
         在 Clash 的规则文件中添加 PROCESS-NAME 规则，如 `PROCESS-NAME,chrome.exe,DIRECT`。保存并重启后，该应用的流量将绕过代理直连。适用于游戏或内网程序等特殊场景。<hr />    </div>
 </div>
 <div class="panel panel-default">
-    <div class="panel-heading"><h5>WinXray 节点延迟检测如何优化视频访问？</h5></div>
+    <div class="panel-heading"><h5>Clash 订阅被墙或无法下载如何绕过？</h5></div>
     <div class="panel-body">
-        WinXray 定期测速节点延迟和丢包率，并结合策略组自动选择最佳节点。保证视频流量通过低延迟节点，减少缓冲和卡顿，提高播放流畅度和网络体验。<hr />    </div>
-</div>
-<div class="panel panel-default">
-    <div class="panel-heading"><h5>Potatso Lite 是否支持手动节点管理？</h5></div>
-    <div class="panel-body">
-        支持。用户可手动输入节点信息或扫描二维码导入节点，并可进行修改或删除。虽然不支持自动订阅更新，但足以满足轻量用户对节点管理和流量分流的需求。<hr />    </div>
-</div>
-<div class="panel panel-default">
-    <div class="panel-heading"><h5>SSR 的协议参数如何提高抗封锁能力？</h5></div>
-    <div class="panel-body">
-        SSR 的协议参数可以模拟不同流量特征，使加密流量更像普通 HTTP 或 HTTPS。合理选择协议类型和混淆参数，可以有效降低被封锁的风险，提高节点长期可用性。<hr />    </div>
-</div>
-<div class="panel panel-default">
-    <div class="panel-heading"><h5>Potatso Lite 是否支持多节点测试？</h5></div>
-    <div class="panel-body">
-        Potatso Lite 支持手动测试单个节点延迟，但不支持批量自动测速。用户需逐个连接测试节点性能，或者结合其他客户端获取更全面的测速信息。    </div>
+        若订阅源被直接屏蔽，可尝试先在境外服务器上用代理代理获取订阅并通过中转服务器公开一个新的链接；或者使用 HTTPS 与 CDN 中转、或将订阅以文件形式托管在不易被封的云存储上。    </div>
 </div>
 <div class="panel panel-default mt-5">
     <div class="panel-heading">
@@ -338,16 +338,16 @@ IPLC、IEPL中转，点对点专线连接。高速冲浪，科学上网不二选
     </div>
     <div class="panel-body">
         <ul class="p-0 x-0" style="list-style: none;margin: 0;padding: 0;">
-                        <li class="py-2"><a href="/free-nodes/2026-10-18-free-node-subscribe.htm" title="10月18日→22.2M/S|免费节点Clash/SSR/V2rayC订阅链接地址分享">10月18日→22.2M/S|免费节点Clash/SSR/V2rayC订阅链接地址分享</a><hr /></li>
-                        <li class="py-2"><a href="/free-nodes/2026-10-24-free-clash.htm" title="10月24日→21.4M/S|免费节点Clash/SSR/V2rayC订阅链接地址分享">10月24日→21.4M/S|免费节点Clash/SSR/V2rayC订阅链接地址分享</a><hr /></li>
-                        <li class="py-2"><a href="/free-nodes/2026-11-12-clash-v2ray-ss-ssr.htm" title="11月12日→18.7M/S|免费节点Clash/SSR/V2rayC订阅链接地址分享">11月12日→18.7M/S|免费节点Clash/SSR/V2rayC订阅链接地址分享</a><hr /></li>
-                        <li class="py-2"><a href="/free-nodes/2026-11-8-free-v2ray.htm" title="11月8日→22.8M/S|免费节点Clash/SSR/V2rayC订阅链接地址分享">11月8日→22.8M/S|免费节点Clash/SSR/V2rayC订阅链接地址分享</a><hr /></li>
-                        <li class="py-2"><a href="/free-nodes/2026-10-30-free-shadowrocket-node.htm" title="10月30日→21.2M/S|免费节点Clash/SSR/V2rayC订阅链接地址分享">10月30日→21.2M/S|免费节点Clash/SSR/V2rayC订阅链接地址分享</a><hr /></li>
-                        <li class="py-2"><a href="/free-nodes/2026-10-14-free-v2ray.htm" title="10月14日→20.9M/S|免费节点Clash/SSR/V2rayC订阅链接地址分享">10月14日→20.9M/S|免费节点Clash/SSR/V2rayC订阅链接地址分享</a><hr /></li>
-                        <li class="py-2"><a href="/free-nodes/2026-11-20-free-shadowrocket-node.htm" title="11月20日→22M/S|免费节点Clash/SSR/V2rayC订阅链接地址分享">11月20日→22M/S|免费节点Clash/SSR/V2rayC订阅链接地址分享</a><hr /></li>
-                        <li class="py-2"><a href="/free-nodes/2026-11-4-clash-node.htm" title="11月4日→22.8M/S|免费节点Clash/SSR/V2rayC订阅链接地址分享">11月4日→22.8M/S|免费节点Clash/SSR/V2rayC订阅链接地址分享</a><hr /></li>
-                        <li class="py-2"><a href="/free-nodes/node-share-links-2026-10-19.htm" title="10月19日→18.3M/S|免费节点Clash/SSR/V2rayC订阅链接地址分享">10月19日→18.3M/S|免费节点Clash/SSR/V2rayC订阅链接地址分享</a><hr /></li>
+                        <li class="py-2"><a href="/free-nodes/free-subscribe-node-2026-10-13.htm" title="10月13日→21.9M/S|免费节点Clash/SSR/V2rayC订阅链接地址分享">10月13日→21.9M/S|免费节点Clash/SSR/V2rayC订阅链接地址分享</a><hr /></li>
+                        <li class="py-2"><a href="/free-nodes/2026-10-26-free-v2ray.htm" title="10月26日→22.1M/S|免费节点Clash/SSR/V2rayC订阅链接地址分享">10月26日→22.1M/S|免费节点Clash/SSR/V2rayC订阅链接地址分享</a><hr /></li>
+                        <li class="py-2"><a href="/free-nodes/free-subscribe-node-2026-11-15.htm" title="11月15日→22.4M/S|免费节点Clash/SSR/V2rayC订阅链接地址分享">11月15日→22.4M/S|免费节点Clash/SSR/V2rayC订阅链接地址分享</a><hr /></li>
                         <li class="py-2"><a href="/free-nodes/free-subscribe-node-2026-11-1.htm" title="11月1日→21.2M/S|免费节点Clash/SSR/V2rayC订阅链接地址分享">11月1日→21.2M/S|免费节点Clash/SSR/V2rayC订阅链接地址分享</a><hr /></li>
+                        <li class="py-2"><a href="/free-nodes/2026-11-10-free-ssr-subscribe.htm" title="11月10日→18.1M/S|免费节点Clash/SSR/V2rayC订阅链接地址分享">11月10日→18.1M/S|免费节点Clash/SSR/V2rayC订阅链接地址分享</a><hr /></li>
+                        <li class="py-2"><a href="/free-nodes/node-share-links-2026-11-25.htm" title="11月25日→22.3M/S|免费节点Clash/SSR/V2rayC订阅链接地址分享">11月25日→22.3M/S|免费节点Clash/SSR/V2rayC订阅链接地址分享</a><hr /></li>
+                        <li class="py-2"><a href="/free-nodes/2026-10-28-clash-node.htm" title="10月28日→19.1M/S|免费节点Clash/SSR/V2rayC订阅链接地址分享">10月28日→19.1M/S|免费节点Clash/SSR/V2rayC订阅链接地址分享</a><hr /></li>
+                        <li class="py-2"><a href="/free-nodes/node-share-links-2026-11-3.htm" title="11月3日→19.7M/S|免费节点Clash/SSR/V2rayC订阅链接地址分享">11月3日→19.7M/S|免费节点Clash/SSR/V2rayC订阅链接地址分享</a><hr /></li>
+                        <li class="py-2"><a href="/free-nodes/2026-10-14-free-v2ray.htm" title="10月14日→20.9M/S|免费节点Clash/SSR/V2rayC订阅链接地址分享">10月14日→20.9M/S|免费节点Clash/SSR/V2rayC订阅链接地址分享</a><hr /></li>
+                        <li class="py-2"><a href="/free-nodes/free-v2ray-subscribe-2026-11-5.htm" title="11月5日→22.7M/S|免费节点Clash/SSR/V2rayC订阅链接地址分享">11月5日→22.7M/S|免费节点Clash/SSR/V2rayC订阅链接地址分享</a><hr /></li>
                     </ul>
     </div>
 </div>
@@ -359,7 +359,7 @@ IPLC、IEPL中转，点对点专线连接。高速冲浪，科学上网不二选
     <div class="panel-body">
         <ul class="p-0 x-0" style="list-style: none;margin: 0;padding: 0;">
                         <li class="py-2">
-                <h4><span class="badge" style="float: right;">20</span> <a href="/date/2026-11/" title="2026-11 归档">2026-11</a></h4>
+                <h4><span class="badge" style="float: right;">27</span> <a href="/date/2026-11/" title="2026-11 归档">2026-11</a></h4>
             </li>
                         <li class="py-2">
                 <h4><span class="badge" style="float: right;">21</span> <a href="/date/2026-10/" title="2026-10 归档">2026-10</a></h4>
